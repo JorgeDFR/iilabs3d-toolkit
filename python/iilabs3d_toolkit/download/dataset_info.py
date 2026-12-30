@@ -25,9 +25,11 @@ iilabs3d_calib_seq_extrinsic = [
     "calib_infinity",
 ]
 
-iilabs3d_lidar_sensors = [
-    "livox_mid_360",
-    "ouster_os1_64",
-    "robosense_rs_helios_5515",
-    "velodyne_vlp_16",
-]
+SENSOR_NAME_MAP = {
+    "livox_mid_360": "livox_mid-360",
+    "ouster_os1_64": "ouster_os1-64",
+    "robosense_rs_helios_5515": "robosense_rs-helios-5515",
+    "velodyne_vlp_16": "velodyne_vlp-16",
+}
+
+iilabs3d_lidar_sensors = list(SENSOR_NAME_MAP)

@@ -1,0 +1,602 @@
+{
+  "schema_version": 1,
+  "dataset_doi": "10.25747/VHNJ-WM80",
+  "release": "inesctec-vhnj-wm80",
+  "status": "verified",
+  "files": [
+    {
+      "remote_path": "benchmark/livox_mid-360/livox_elevator_2025-02-06-18-13-55.bag",
+      "local_path": "benchmark/livox_mid-360/elevator/livox_elevator_2025-02-06-18-13-55.bag",
+      "size_bytes": 2199605248,
+      "sha256": "69b50ab65246c03f20f1b237e38a3be55b0564abaddb4e5afc500c24771b96cc"
+    },
+    {
+      "remote_path": "benchmark/livox_mid-360/livox_loop_2025-02-06-18-24-40.bag",
+      "local_path": "benchmark/livox_mid-360/loop/livox_loop_2025-02-06-18-24-40.bag",
+      "size_bytes": 3566867325,
+      "sha256": "de73eaa1b4c69b021227fdc42441eaf3ca2ed5727b33d99644824471b25cb530"
+    },
+    {
+      "remote_path": "benchmark/livox_mid-360/livox_nav_a_diff_2025-02-05-17-18-07.bag",
+      "local_path": "benchmark/livox_mid-360/nav_a_diff/livox_nav_a_diff_2025-02-05-17-18-07.bag",
+      "size_bytes": 4329936738,
+      "sha256": "5a58eebc97d9d784825463db0fe53faa54ac5df8c67e489720b1363047911b34"
+    },
+    {
+      "remote_path": "benchmark/livox_mid-360/livox_nav_a_omni_2025-02-05-16-30-32.bag",
+      "local_path": "benchmark/livox_mid-360/nav_a_omni/livox_nav_a_omni_2025-02-05-16-30-32.bag",
+      "size_bytes": 2217148413,
+      "sha256": "7e10c5d139bc435c2066585c2f5d27726c40b13961a26e0236920ae62a3a1fd2"
+    },
+    {
+      "remote_path": "benchmark/livox_mid-360/livox_ramp_2025-02-06-08-08-21.bag",
+      "local_path": "benchmark/livox_mid-360/ramp/livox_ramp_2025-02-06-08-08-21.bag",
+      "size_bytes": 1023638402,
+      "sha256": "ecaaa39155d0c4caa5edac11a17d1d823d0fece0dece0d0c2ec8fbe52f9de0f3"
+    },
+    {
+      "remote_path": "benchmark/livox_mid-360/livox_slippage_2025-02-05-16-25-36.bag",
+      "local_path": "benchmark/livox_mid-360/slippage/livox_slippage_2025-02-05-16-25-36.bag",
+      "size_bytes": 526490846,
+      "sha256": "63cd2a8b51127b8218b6d00a23b3ceba57aff9a5f71d33bb533abb0292295de4"
+    },
+    {
+      "remote_path": "benchmark/ouster_os1-64/ouster_elevator_2025-02-07-16-17-43.bag",
+      "local_path": "benchmark/ouster_os1-64/elevator/ouster_elevator_2025-02-07-16-17-43.bag",
+      "size_bytes": 24085475951,
+      "sha256": "6cf1e543238d69b52b85482820d8e0bc04d479aeeb8a51aeeaa7d55b01bc9cee"
+    },
+    {
+      "remote_path": "benchmark/ouster_os1-64/ouster_loop_2025-02-07-15-38-05.bag",
+      "local_path": "benchmark/ouster_os1-64/loop/ouster_loop_2025-02-07-15-38-05.bag",
+      "size_bytes": 39371275790,
+      "sha256": "1962eef036b0d4229d942c543946eccbed32830a1f85de5a810174637f8e726e"
+    },
+    {
+      "remote_path": "benchmark/ouster_os1-64/ouster_nav_a_diff_2025-02-07-13-05-01.bag",
+      "local_path": "benchmark/ouster_os1-64/nav_a_diff/ouster_nav_a_diff_2025-02-07-13-05-01.bag",
+      "size_bytes": 48164911024,
+      "sha256": "f1c6620f7ebbff3d74bee805fa5ef224939bd44c8c966ce1945ffe16b9aff052"
+    },
+    {
+      "remote_path": "benchmark/ouster_os1-64/ouster_nav_a_omni_2025-02-07-13-44-03.bag",
+      "local_path": "benchmark/ouster_os1-64/nav_a_omni/ouster_nav_a_omni_2025-02-07-13-44-03.bag",
+      "size_bytes": 24637246105,
+      "sha256": "a3a7be4363a97f5208e5598f62489d27549501fda1c6730e86abe5988a15ae7a"
+    },
+    {
+      "remote_path": "benchmark/ouster_os1-64/ouster_ramp_2025-02-07-13-54-54.bag",
+      "local_path": "benchmark/ouster_os1-64/ramp/ouster_ramp_2025-02-07-13-54-54.bag",
+      "size_bytes": 11779726816,
+      "sha256": "2224ed815564a17bd8239e9c50476ba5e44b1a168bc8869433eacb6ab9763c84"
+    },
+    {
+      "remote_path": "benchmark/ouster_os1-64/ouster_slippage_2025-02-07-13-38-37.bag",
+      "local_path": "benchmark/ouster_os1-64/slippage/ouster_slippage_2025-02-07-13-38-37.bag",
+      "size_bytes": 6460483204,
+      "sha256": "403feb2e1aa10ee694ec3b4a6a060411fa94162274af3dd1c5d906fec7848fe5"
+    },
+    {
+      "remote_path": "benchmark/robosense_rs-helios-5515/robosense_elevator_2025-02-06-18-59-34.bag",
+      "local_path": "benchmark/robosense_rs-helios-5515/elevator/robosense_elevator_2025-02-06-18-59-34.bag",
+      "size_bytes": 11496401410,
+      "sha256": "2686fa4b9664a8c9ae3c3501144bee50e4e63cfcd58a7e576f4545b3d8ebb958"
+    },
+    {
+      "remote_path": "benchmark/robosense_rs-helios-5515/robosense_loop_2025-02-06-19-07-51.bag",
+      "local_path": "benchmark/robosense_rs-helios-5515/loop/robosense_loop_2025-02-06-19-07-51.bag",
+      "size_bytes": 18956348341,
+      "sha256": "ac910aca37cd2c2b3bb46e878cc8e17ccc3dce0f1838cdaa660c03daf5ddc26a"
+    },
+    {
+      "remote_path": "benchmark/robosense_rs-helios-5515/robosense_nav_a_diff_2025-02-07-08-21-58.bag",
+      "local_path": "benchmark/robosense_rs-helios-5515/nav_a_diff/robosense_nav_a_diff_2025-02-07-08-21-58.bag",
+      "size_bytes": 22959833127,
+      "sha256": "94b64474876168c353d057084b3fe596ecee5a0974ce97359106ef4f09014105"
+    },
+    {
+      "remote_path": "benchmark/robosense_rs-helios-5515/robosense_nav_a_omni_2025-02-07-08-36-17.bag",
+      "local_path": "benchmark/robosense_rs-helios-5515/nav_a_omni/robosense_nav_a_omni_2025-02-07-08-36-17.bag",
+      "size_bytes": 11782328999,
+      "sha256": "b7c2abce2399dd9db44e9b13d975abb80eb9fcce7439f3f16151dacb35a2b0fc"
+    },
+    {
+      "remote_path": "benchmark/robosense_rs-helios-5515/robosense_ramp_2025-02-06-19-22-54.bag",
+      "local_path": "benchmark/robosense_rs-helios-5515/ramp/robosense_ramp_2025-02-06-19-22-54.bag",
+      "size_bytes": 5137365915,
+      "sha256": "d100969821244ae62aee3c7993897f2d5c61e135b2d2def1a5c55475e111f965"
+    },
+    {
+      "remote_path": "benchmark/robosense_rs-helios-5515/robosense_slippage_2025-02-06-19-29-08.bag",
+      "local_path": "benchmark/robosense_rs-helios-5515/slippage/robosense_slippage_2025-02-06-19-29-08.bag",
+      "size_bytes": 2884836176,
+      "sha256": "fc69fd6c10df416cb8eecbc002d8a9b940e8c160d5e3f7cf75e8734bda87f533"
+    },
+    {
+      "remote_path": "benchmark/velodyne_vlp-16/velodyne_elevator_2025-02-05-15-04-36.bag",
+      "local_path": "benchmark/velodyne_vlp-16/elevator/velodyne_elevator_2025-02-05-15-04-36.bag",
+      "size_bytes": 3020338969,
+      "sha256": "3740f8ccd44c48b1928e172197f296fb8ce4171a473b4f1e81a23f41dbf2ad81"
+    },
+    {
+      "remote_path": "benchmark/velodyne_vlp-16/velodyne_loop_2025-02-05-12-33-01.bag",
+      "local_path": "benchmark/velodyne_vlp-16/loop/velodyne_loop_2025-02-05-12-33-01.bag",
+      "size_bytes": 3925384229,
+      "sha256": "54cc3f4442525b474a7fecc7e40f91dbeaab543f5f05afe62c2e6fc20749efa8"
+    },
+    {
+      "remote_path": "benchmark/velodyne_vlp-16/velodyne_nav_a_diff_2025-02-05-11-28-45.bag",
+      "local_path": "benchmark/velodyne_vlp-16/nav_a_diff/velodyne_nav_a_diff_2025-02-05-11-28-45.bag",
+      "size_bytes": 4701541838,
+      "sha256": "21b0e6fdad3d9354ecfe812dab9ae80c68674de9cc104f6a8b70e59d04f11a2b"
+    },
+    {
+      "remote_path": "benchmark/velodyne_vlp-16/velodyne_nav_a_omni_2025-02-05-12-04-26.bag",
+      "local_path": "benchmark/velodyne_vlp-16/nav_a_omni/velodyne_nav_a_omni_2025-02-05-12-04-26.bag",
+      "size_bytes": 2410378153,
+      "sha256": "a650952a3f8ca666314cd21d4f5e78b749c2872c27dbc19719578bf5f8260510"
+    },
+    {
+      "remote_path": "benchmark/velodyne_vlp-16/velodyne_ramp_2025-02-05-14-40-54.bag",
+      "local_path": "benchmark/velodyne_vlp-16/ramp/velodyne_ramp_2025-02-05-14-40-54.bag",
+      "size_bytes": 1206531934,
+      "sha256": "27326ca6b828e74ee6fa600ad48b4559d7548941edc3d84db284b26a33ad2c2c"
+    },
+    {
+      "remote_path": "benchmark/velodyne_vlp-16/velodyne_slippage_2025-02-05-10-39-46.bag",
+      "local_path": "benchmark/velodyne_vlp-16/slippage/velodyne_slippage_2025-02-05-10-39-46.bag",
+      "size_bytes": 656793293,
+      "sha256": "68b70c05c48503d9c87cf8435cc16818787e376843902117c6ea138ff50bdbdd"
+    },
+    {
+      "remote_path": "calibration/calib_livox_mid-360.yaml",
+      "local_path": "benchmark/livox_mid-360/calib_livox_mid-360.yaml",
+      "size_bytes": 1560,
+      "sha256": "f883be2ed7b68e37f19b573bc02ec47b140e5bd07338ca4d698d90ff2cae8fe9"
+    },
+    {
+      "remote_path": "calibration/calib_ouster_os1-64.yaml",
+      "local_path": "benchmark/ouster_os1-64/calib_ouster_os1-64.yaml",
+      "size_bytes": 1581,
+      "sha256": "394ba5d5948aaf5aa3c9888e37be533cc57d922306731044a2689fe1eb9a378e"
+    },
+    {
+      "remote_path": "calibration/calib_robosense_rs-helios-5515.yaml",
+      "local_path": "benchmark/robosense_rs-helios-5515/calib_robosense_rs-helios-5515.yaml",
+      "size_bytes": 1225,
+      "sha256": "a3f8168623aa6f18ee31de087eeec77a4287b18ca5ce3be919dbc8685a90b2c2"
+    },
+    {
+      "remote_path": "calibration/calib_velodyne_vlp-16.yaml",
+      "local_path": "benchmark/velodyne_vlp-16/calib_velodyne_vlp-16.yaml",
+      "size_bytes": 1208,
+      "sha256": "e09600e89494e29bfc6341be6ebab520dd304587ab8113f8579b77fa0f59e13b"
+    },
+    {
+      "remote_path": "calibration/extrinsic/livox_mid-360/livox_calib_full_excite_2025-02-05-16-04-48.bag",
+      "local_path": "calibration/extrinsic/livox_mid-360/calib_full_excite/livox_calib_full_excite_2025-02-05-16-04-48.bag",
+      "size_bytes": 261657134,
+      "sha256": "40b413133a93561163996d5de6553d839a2c82a0cfc221cea3da940c4796be89"
+    },
+    {
+      "remote_path": "calibration/extrinsic/livox_mid-360/livox_calib_infinity_2025-02-05-16-19-13.bag",
+      "local_path": "calibration/extrinsic/livox_mid-360/calib_infinity/livox_calib_infinity_2025-02-05-16-19-13.bag",
+      "size_bytes": 832106497,
+      "sha256": "36ac4bd41649e7e1735a0e3bda0054fcebf3e4bfc247b23ec0c0837dc982055f"
+    },
+    {
+      "remote_path": "calibration/extrinsic/ouster_os1-64/ouster_calib_full_excite_2025-02-07-15-29-53.bag",
+      "local_path": "calibration/extrinsic/ouster_os1-64/calib_full_excite/ouster_calib_full_excite_2025-02-07-15-29-53.bag",
+      "size_bytes": 3417335718,
+      "sha256": "03ec227d3d32c36feae976b84de16cd718bcd299284500a16d35cf1a3c799ad5"
+    },
+    {
+      "remote_path": "calibration/extrinsic/ouster_os1-64/ouster_calib_infinity_2025-02-07-14-22-48.bag",
+      "local_path": "calibration/extrinsic/ouster_os1-64/calib_infinity/ouster_calib_infinity_2025-02-07-14-22-48.bag",
+      "size_bytes": 9218601719,
+      "sha256": "edc9b9bfe9e6f5013d046ba84a33f3e6663848e5ce6dc9f68f22031ed5914512"
+    },
+    {
+      "remote_path": "calibration/extrinsic/robosense_rs-helios-5515/robosense_calib_full_excite_2025-02-07-08-59-25.bag",
+      "local_path": "calibration/extrinsic/robosense_rs-helios-5515/calib_full_excite/robosense_calib_full_excite_2025-02-07-08-59-25.bag",
+      "size_bytes": 1638532629,
+      "sha256": "0a427b8c682f547c2f7842b0584a25d0dddca21e608762a64f0944971d1d8a5d"
+    },
+    {
+      "remote_path": "calibration/extrinsic/robosense_rs-helios-5515/robosense_calib_infinity_2025-02-07-08-55-32.bag",
+      "local_path": "calibration/extrinsic/robosense_rs-helios-5515/calib_infinity/robosense_calib_infinity_2025-02-07-08-55-32.bag",
+      "size_bytes": 4477896981,
+      "sha256": "a68cc46bcc584014bdb36a2fc17c472f8ef3ff087bf638ec52419b2df2a6a14e"
+    },
+    {
+      "remote_path": "calibration/extrinsic/velodyne_vlp-16/velodyne_calib_full_excite_2025-02-05-10-02-29.bag",
+      "local_path": "calibration/extrinsic/velodyne_vlp-16/calib_full_excite/velodyne_calib_full_excite_2025-02-05-10-02-29.bag",
+      "size_bytes": 326978020,
+      "sha256": "863f821c867ffeb63d182d2eebf1f37834b61a8ab1c960923c319d27e4c02238"
+    },
+    {
+      "remote_path": "calibration/extrinsic/velodyne_vlp-16/velodyne_calib_infinity_2025-02-05-10-32-07.bag",
+      "local_path": "calibration/extrinsic/velodyne_vlp-16/calib_infinity/velodyne_calib_infinity_2025-02-05-10-32-07.bag",
+      "size_bytes": 917623937,
+      "sha256": "f63ce067e547a45ae5652c60df43449fe6ce535a26ea4238099470fcc6d2bd12"
+    },
+    {
+      "remote_path": "calibration/intrinsic/imu/livox_imu_calib_2025-02-13-09-49-44.bag",
+      "local_path": "calibration/intrinsic/imu/livox_imu_calib_2025-02-13-09-49-44.bag",
+      "size_bytes": 823168008,
+      "sha256": "d3b0087a4f80023ec17f3b2f09399a052eb753615a69bed9e9c274baba36618d"
+    },
+    {
+      "remote_path": "calibration/intrinsic/imu/ouster_imu_calib_2025-02-14-13-19-26.bag",
+      "local_path": "calibration/intrinsic/imu/ouster_imu_calib_2025-02-14-13-19-26.bag",
+      "size_bytes": 410471625,
+      "sha256": "3203242b5aaca7f36e592bfe72e7fc14e2e435776f5fcefaa9f0fa587e13a081"
+    },
+    {
+      "remote_path": "calibration/intrinsic/imu/xsens_imu_calib_2024-12-10-08-59-21.bag",
+      "local_path": "calibration/intrinsic/imu/xsens_imu_calib_2024-12-10-08-59-21.bag",
+      "size_bytes": 1631593191,
+      "sha256": "429eb985c36d45b63f4e85f697bb3c839e66184a00b5fda44f70ddb6a4b033e1"
+    },
+    {
+      "remote_path": "calibration/intrinsic/wheel-odometry/livox_mid-360/livox_calib_square_ccw_no_rot_2025-02-05-16-14-32.bag",
+      "local_path": "calibration/intrinsic/wheel-odometry/livox_calib_square_ccw_no_rot_2025-02-05-16-14-32.bag",
+      "size_bytes": 396716743,
+      "sha256": "33a7c7680a162955511e2cd843de7cd79c565bbcebfcb08d46cca23632b328e4"
+    },
+    {
+      "remote_path": "calibration/intrinsic/wheel-odometry/livox_mid-360/livox_calib_square_ccw_rot_2025-02-05-16-16-32.bag",
+      "local_path": "calibration/intrinsic/wheel-odometry/livox_calib_square_ccw_rot_2025-02-05-16-16-32.bag",
+      "size_bytes": 585513935,
+      "sha256": "7d1467728fb6c51d57abbcbb09789f0e466a21a8cc87d6874b3afece7c3e3000"
+    },
+    {
+      "remote_path": "calibration/intrinsic/wheel-odometry/livox_mid-360/livox_calib_square_cw_no_rot_2025-02-05-16-12-05.bag",
+      "local_path": "calibration/intrinsic/wheel-odometry/livox_calib_square_cw_no_rot_2025-02-05-16-12-05.bag",
+      "size_bytes": 406441779,
+      "sha256": "b73c2fcba1559c8a6470889b8d0a9d59aafafee41fff890861c3068f43ea1a8d"
+    },
+    {
+      "remote_path": "calibration/intrinsic/wheel-odometry/livox_mid-360/livox_calib_square_cw_rot_2025-02-05-16-08-52.bag",
+      "local_path": "calibration/intrinsic/wheel-odometry/livox_calib_square_cw_rot_2025-02-05-16-08-52.bag",
+      "size_bytes": 592369862,
+      "sha256": "0182df322566e1712f6be9ef56c7663d77137366b66f90c7d0eaddc4cf9fe7a8"
+    },
+    {
+      "remote_path": "calibration/intrinsic/wheel-odometry/ouster_os1-64/ouster_calib_square_ccw_no_rot_2025-02-07-14-17-21.bag",
+      "local_path": "calibration/intrinsic/wheel-odometry/ouster_calib_square_ccw_no_rot_2025-02-07-14-17-21.bag",
+      "size_bytes": 4476164804,
+      "sha256": "a468c45d20037742a8f0f0342a89c8ffd989993712c2a0c1f0e55366f1a692b6"
+    },
+    {
+      "remote_path": "calibration/intrinsic/wheel-odometry/ouster_os1-64/ouster_calib_square_ccw_rot_2025-02-07-14-14-34.bag",
+      "local_path": "calibration/intrinsic/wheel-odometry/ouster_calib_square_ccw_rot_2025-02-07-14-14-34.bag",
+      "size_bytes": 6524069311,
+      "sha256": "99135f85c185329879c273b6a2eed8c1527c2bb038f552e42fb33db45d9d9d43"
+    },
+    {
+      "remote_path": "calibration/intrinsic/wheel-odometry/ouster_os1-64/ouster_calib_square_cw_no_rot_2025-02-07-14-11-45.bag",
+      "local_path": "calibration/intrinsic/wheel-odometry/ouster_calib_square_cw_no_rot_2025-02-07-14-11-45.bag",
+      "size_bytes": 4488919245,
+      "sha256": "0cf64492f6b7bdf67662146095370b1ecf3773848a535aed5574084f0e40d21d"
+    },
+    {
+      "remote_path": "calibration/intrinsic/wheel-odometry/ouster_os1-64/ouster_calib_square_cw_rot_2025-02-07-14-08-54.bag",
+      "local_path": "calibration/intrinsic/wheel-odometry/ouster_calib_square_cw_rot_2025-02-07-14-08-54.bag",
+      "size_bytes": 6460694499,
+      "sha256": "c7b9eb64d4c45c3d82b4c2179393f342eec89b4dc5cdc882cb4f1d9480525a95"
+    },
+    {
+      "remote_path": "calibration/intrinsic/wheel-odometry/robosense_rs-helios-5515/robosense_calib_square_ccw_no_rot_2025-02-07-08-50-37.bag",
+      "local_path": "calibration/intrinsic/wheel-odometry/robosense_calib_square_ccw_no_rot_2025-02-07-08-50-37.bag",
+      "size_bytes": 2191819960,
+      "sha256": "94d50a17dfe24d376ec254ae671e1872897d4619ec36f5d45ae4e0b59a5a0e00"
+    },
+    {
+      "remote_path": "calibration/intrinsic/wheel-odometry/robosense_rs-helios-5515/robosense_calib_square_ccw_rot_2025-02-07-08-52-28.bag",
+      "local_path": "calibration/intrinsic/wheel-odometry/robosense_calib_square_ccw_rot_2025-02-07-08-52-28.bag",
+      "size_bytes": 3520351282,
+      "sha256": "e54d205b40859f1ad0d06bf6f557b07eda78df581acd5d380d4b340d0cc9e606"
+    },
+    {
+      "remote_path": "calibration/intrinsic/wheel-odometry/robosense_rs-helios-5515/robosense_calib_square_cw_no_rot_2025-02-07-08-48-20.bag",
+      "local_path": "calibration/intrinsic/wheel-odometry/robosense_calib_square_cw_no_rot_2025-02-07-08-48-20.bag",
+      "size_bytes": 2082430384,
+      "sha256": "6a6f1c9338e3e69223e2104c06f3966f2dac58e51b6ca9fc8ee4645a7e6b9a47"
+    },
+    {
+      "remote_path": "calibration/intrinsic/wheel-odometry/robosense_rs-helios-5515/robosense_calib_square_cw_rot_2025-02-07-08-45-32.bag",
+      "local_path": "calibration/intrinsic/wheel-odometry/robosense_calib_square_cw_rot_2025-02-07-08-45-32.bag",
+      "size_bytes": 3052172888,
+      "sha256": "dd4a6025e7fdbb897519831445e6d42d70d6f46993038e267c9e21bf3d7d4330"
+    },
+    {
+      "remote_path": "calibration/intrinsic/wheel-odometry/velodyne_vlp-16/velodyne_calib_square_ccw_no_rot_2025-02-05-10-25-14.bag",
+      "local_path": "calibration/intrinsic/wheel-odometry/velodyne_calib_square_ccw_no_rot_2025-02-05-10-25-14.bag",
+      "size_bytes": 447145484,
+      "sha256": "c771bd45dfe66a8f42bd2eb59986655fc42c54b506b192657964f98fa03e6c6b"
+    },
+    {
+      "remote_path": "calibration/intrinsic/wheel-odometry/velodyne_vlp-16/velodyne_calib_square_ccw_rot_2025-02-05-10-28-23.bag",
+      "local_path": "calibration/intrinsic/wheel-odometry/velodyne_calib_square_ccw_rot_2025-02-05-10-28-23.bag",
+      "size_bytes": 646263287,
+      "sha256": "f8923a7210229f88dc274158baaf68f434273fa69adb63610f0e5ae0f9aab399"
+    },
+    {
+      "remote_path": "calibration/intrinsic/wheel-odometry/velodyne_vlp-16/velodyne_calib_square_cw_no_rot_2025-02-05-10-23-00.bag",
+      "local_path": "calibration/intrinsic/wheel-odometry/velodyne_calib_square_cw_no_rot_2025-02-05-10-23-00.bag",
+      "size_bytes": 439562452,
+      "sha256": "a38010c6ecb8590ae5642dc344195b8228350b5be700ab773ea94911b0086d55"
+    },
+    {
+      "remote_path": "calibration/intrinsic/wheel-odometry/velodyne_vlp-16/velodyne_calib_square_cw_rot_2025-02-05-10-20-37.bag",
+      "local_path": "calibration/intrinsic/wheel-odometry/velodyne_calib_square_cw_rot_2025-02-05-10-20-37.bag",
+      "size_bytes": 651201114,
+      "sha256": "0018d38fa19092509f0d9164cbaf7056af40c7e8a7667c9f4c67d30826735bcf"
+    },
+    {
+      "remote_path": "ground-truth/benchmark/livox_mid-360/elevator/ground_truth.tum",
+      "local_path": "benchmark/livox_mid-360/elevator/ground_truth.tum",
+      "size_bytes": 2034615,
+      "sha256": "5fb8bd33edc604a3a34f1e8ce13f26dd9fc82d7a1152114ebaf731551c488edc"
+    },
+    {
+      "remote_path": "ground-truth/benchmark/livox_mid-360/loop/ground_truth.tum",
+      "local_path": "benchmark/livox_mid-360/loop/ground_truth.tum",
+      "size_bytes": 17883258,
+      "sha256": "6e8d92a080a5ea8d3d68e663b7fd9fbf532c89e439ee6f59ac9c81e10851eece"
+    },
+    {
+      "remote_path": "ground-truth/benchmark/livox_mid-360/nav_a_diff/ground_truth.tum",
+      "local_path": "benchmark/livox_mid-360/nav_a_diff/ground_truth.tum",
+      "size_bytes": 36622824,
+      "sha256": "2fe5bea8933651f4830789ca2856e7c183383d9cf51ce5e600c4a4d62bd5456e"
+    },
+    {
+      "remote_path": "ground-truth/benchmark/livox_mid-360/nav_a_omni/ground_truth.tum",
+      "local_path": "benchmark/livox_mid-360/nav_a_omni/ground_truth.tum",
+      "size_bytes": 18782968,
+      "sha256": "066fe24113842711bc3983b07d0258a6d3d688d380c7b85d7c377a5dcb9f2277"
+    },
+    {
+      "remote_path": "ground-truth/benchmark/livox_mid-360/ramp/ground_truth.tum",
+      "local_path": "benchmark/livox_mid-360/ramp/ground_truth.tum",
+      "size_bytes": 8585374,
+      "sha256": "a8307d66b343b8728690722a756678cc9be74fa88364c1f3b3a0f58d691c518e"
+    },
+    {
+      "remote_path": "ground-truth/benchmark/livox_mid-360/slippage/ground_truth.tum",
+      "local_path": "benchmark/livox_mid-360/slippage/ground_truth.tum",
+      "size_bytes": 4578374,
+      "sha256": "a78105c58ecd13fcc118ab2c0ffbb1dd163d63b4ae401f3b17304ffc52775757"
+    },
+    {
+      "remote_path": "ground-truth/benchmark/ouster_os1-64/elevator/ground_truth.tum",
+      "local_path": "benchmark/ouster_os1-64/elevator/ground_truth.tum",
+      "size_bytes": 1656758,
+      "sha256": "102119a21188e3eedf055740d38b3bac18779f285d62edcf33b926b589d7069f"
+    },
+    {
+      "remote_path": "ground-truth/benchmark/ouster_os1-64/loop/ground_truth.tum",
+      "local_path": "benchmark/ouster_os1-64/loop/ground_truth.tum",
+      "size_bytes": 17626207,
+      "sha256": "1f0ebc4128968dd2c191680f4756e4fffce3f11edbfed0ebd86aeb40d9be36b7"
+    },
+    {
+      "remote_path": "ground-truth/benchmark/ouster_os1-64/nav_a_diff/ground_truth.tum",
+      "local_path": "benchmark/ouster_os1-64/nav_a_diff/ground_truth.tum",
+      "size_bytes": 36767289,
+      "sha256": "53059474195225cf1e7c0db39fec26be74ab7ae5527abd9baaa544d340ab657b"
+    },
+    {
+      "remote_path": "ground-truth/benchmark/ouster_os1-64/nav_a_omni/ground_truth.tum",
+      "local_path": "benchmark/ouster_os1-64/nav_a_omni/ground_truth.tum",
+      "size_bytes": 18835830,
+      "sha256": "559bccea5bf6a6ba17b3476a11ebc2f007e447c409aa03e7e4397fa2a365dd25"
+    },
+    {
+      "remote_path": "ground-truth/benchmark/ouster_os1-64/ramp/ground_truth.tum",
+      "local_path": "benchmark/ouster_os1-64/ramp/ground_truth.tum",
+      "size_bytes": 8911367,
+      "sha256": "0a98304d4186829c00f40ccfdd9b8bb1a816bfc4b7aa88f8c0b7cc536e5f9c9f"
+    },
+    {
+      "remote_path": "ground-truth/benchmark/ouster_os1-64/slippage/ground_truth.tum",
+      "local_path": "benchmark/ouster_os1-64/slippage/ground_truth.tum",
+      "size_bytes": 5055457,
+      "sha256": "c953d85a1efa07b6590f8e730982626c24492c226a404073069d3e69c7fac069"
+    },
+    {
+      "remote_path": "ground-truth/benchmark/robosense_rs-helios-5515/elevator/ground_truth.tum",
+      "local_path": "benchmark/robosense_rs-helios-5515/elevator/ground_truth.tum",
+      "size_bytes": 1744053,
+      "sha256": "75838d6c2d57e3b735a8c1793b80092e1e816c9d1003ffb62775256546ebb6b5"
+    },
+    {
+      "remote_path": "ground-truth/benchmark/robosense_rs-helios-5515/loop/ground_truth.tum",
+      "local_path": "benchmark/robosense_rs-helios-5515/loop/ground_truth.tum",
+      "size_bytes": 17642420,
+      "sha256": "1302050319d0873c890ae32fb28c138333c5546a6e9d6dc941360308f2a6c240"
+    },
+    {
+      "remote_path": "ground-truth/benchmark/robosense_rs-helios-5515/nav_a_diff/ground_truth.tum",
+      "local_path": "benchmark/robosense_rs-helios-5515/nav_a_diff/ground_truth.tum",
+      "size_bytes": 36572318,
+      "sha256": "b673c1ee21218e3d42b3f2d769730bc56180959900be2602e2e0604fe92cbb7c"
+    },
+    {
+      "remote_path": "ground-truth/benchmark/robosense_rs-helios-5515/nav_a_omni/ground_truth.tum",
+      "local_path": "benchmark/robosense_rs-helios-5515/nav_a_omni/ground_truth.tum",
+      "size_bytes": 18818196,
+      "sha256": "f8619f71fc7b2d2146ed6b2c22bc649fedf201861be4d94d09593af3c69f9226"
+    },
+    {
+      "remote_path": "ground-truth/benchmark/robosense_rs-helios-5515/ramp/ground_truth.tum",
+      "local_path": "benchmark/robosense_rs-helios-5515/ramp/ground_truth.tum",
+      "size_bytes": 8173846,
+      "sha256": "96f5cc1ad90af6956760b1c71f606459374a0d95b9d2d236b226363a02e8e5bb"
+    },
+    {
+      "remote_path": "ground-truth/benchmark/robosense_rs-helios-5515/slippage/ground_truth.tum",
+      "local_path": "benchmark/robosense_rs-helios-5515/slippage/ground_truth.tum",
+      "size_bytes": 4671179,
+      "sha256": "6dbd068642f15e95a3abcee51be3a847965916a88cacaec5f68a68b3046b204d"
+    },
+    {
+      "remote_path": "ground-truth/benchmark/velodyne_vlp-16/elevator/ground_truth.tum",
+      "local_path": "benchmark/velodyne_vlp-16/elevator/ground_truth.tum",
+      "size_bytes": 2182644,
+      "sha256": "268c95ae770699d944ccaed1a710e4274b68c1d38629550a9f9ae5fb30fcb57c"
+    },
+    {
+      "remote_path": "ground-truth/benchmark/velodyne_vlp-16/loop/ground_truth.tum",
+      "local_path": "benchmark/velodyne_vlp-16/loop/ground_truth.tum",
+      "size_bytes": 17886817,
+      "sha256": "814826f547892e3ebf6eca6669128c6abac59f1f8fa3dad7ef9b8cf25cc13cde"
+    },
+    {
+      "remote_path": "ground-truth/benchmark/velodyne_vlp-16/nav_a_diff/ground_truth.tum",
+      "local_path": "benchmark/velodyne_vlp-16/nav_a_diff/ground_truth.tum",
+      "size_bytes": 36693602,
+      "sha256": "c7f326a1783d92743809c77057e0dcc19a57d0b93bff3ff9f008e0e59ffd5580"
+    },
+    {
+      "remote_path": "ground-truth/benchmark/velodyne_vlp-16/nav_a_omni/ground_truth.tum",
+      "local_path": "benchmark/velodyne_vlp-16/nav_a_omni/ground_truth.tum",
+      "size_bytes": 18931591,
+      "sha256": "7d1365df5a56c3fa26b50bab5435cd53a740ea03bf700f2cbeff689046bc12a6"
+    },
+    {
+      "remote_path": "ground-truth/benchmark/velodyne_vlp-16/ramp/ground_truth.tum",
+      "local_path": "benchmark/velodyne_vlp-16/ramp/ground_truth.tum",
+      "size_bytes": 8950333,
+      "sha256": "d251c56b5d06614e88c631a25edde4aaeb9aebfaf6598272d4272421043c2bf1"
+    },
+    {
+      "remote_path": "ground-truth/benchmark/velodyne_vlp-16/slippage/ground_truth.tum",
+      "local_path": "benchmark/velodyne_vlp-16/slippage/ground_truth.tum",
+      "size_bytes": 5140331,
+      "sha256": "5222e37b930acf2765572e6ca037612f1a633e11d15e8c89ef778aac0d821e9f"
+    },
+    {
+      "remote_path": "ground-truth/calibration/extrinsic/livox_mid-360/calib_infinity/ground_truth.tum",
+      "local_path": "calibration/extrinsic/livox_mid-360/gt_livox_calib_infinity_2025-02-05-16-19-13.tum",
+      "size_bytes": 7114890,
+      "sha256": "7bdd7e3ab7b9e6891a013d05e97c737bf9f7e788a382bbf1677ad331b506b075"
+    },
+    {
+      "remote_path": "ground-truth/calibration/extrinsic/ouster_os1-64/calib_infinity/ground_truth.tum",
+      "local_path": "calibration/extrinsic/ouster_os1-64/gt_ouster_calib_infinity_2025-02-07-14-22-48.tum",
+      "size_bytes": 7143633,
+      "sha256": "fd51bae908a95e499e80aa838b1dbf9dd961996dc9c4235742ae1ea37e6c526e"
+    },
+    {
+      "remote_path": "ground-truth/calibration/extrinsic/robosense_rs-helios-5515/calib_infinity/ground_truth.tum",
+      "local_path": "calibration/extrinsic/robosense_rs-helios-5515/gt_robosense_calib_infinity_2025-02-07-08-55-32.tum",
+      "size_bytes": 7191417,
+      "sha256": "abe432d688a56ac8db8d674778b313a1da08fe5b9ac015810df1b404dab8492d"
+    },
+    {
+      "remote_path": "ground-truth/calibration/extrinsic/velodyne_vlp-16/calib_infinity/ground_truth.tum",
+      "local_path": "calibration/extrinsic/velodyne_vlp-16/gt_velodyne_calib_infinity_2025-02-05-10-32-07.tum",
+      "size_bytes": 7228366,
+      "sha256": "4b80221511ec0db8786300393d1fa6146a835e33bff63e08efa47cfdaf56faee"
+    },
+    {
+      "remote_path": "ground-truth/calibration/intrinsic/wheel-odometry/livox_mid-360/calib_square_ccw_no_rot/ground_truth.tum",
+      "local_path": "calibration/intrinsic/wheel-odometry/gt_livox_calib_square_ccw_no_rot_2025-02-05-16-14-32.tum",
+      "size_bytes": 3370636,
+      "sha256": "efd494046bca12f6f383409c328a2e36f2ea1a2fdf72e87012f532ce4666e793"
+    },
+    {
+      "remote_path": "ground-truth/calibration/intrinsic/wheel-odometry/livox_mid-360/calib_square_ccw_rot/ground_truth.tum",
+      "local_path": "calibration/intrinsic/wheel-odometry/gt_livox_calib_square_ccw_rot_2025-02-05-16-16-32.tum",
+      "size_bytes": 5076592,
+      "sha256": "9b130d64731cd888a02368f1941e07a3177c6cc0987fe9d1906083bd70fed0ed"
+    },
+    {
+      "remote_path": "ground-truth/calibration/intrinsic/wheel-odometry/livox_mid-360/calib_square_cw_no_rot/ground_truth.tum",
+      "local_path": "calibration/intrinsic/wheel-odometry/gt_livox_calib_square_cw_no_rot_2025-02-05-16-12-05.tum",
+      "size_bytes": 3458829,
+      "sha256": "de0e16f71658231c56a14f75ede665c80c7717c2ed14f3045b2340933f510f8c"
+    },
+    {
+      "remote_path": "ground-truth/calibration/intrinsic/wheel-odometry/livox_mid-360/calib_square_cw_rot/ground_truth.tum",
+      "local_path": "calibration/intrinsic/wheel-odometry/gt_livox_calib_square_cw_rot_2025-02-05-16-08-52.tum",
+      "size_bytes": 5063337,
+      "sha256": "ab95e0749c338bb8c5e08bfdf7cde705f1848f25ce5fbfbf67eee3b9451eb0ab"
+    },
+    {
+      "remote_path": "ground-truth/calibration/intrinsic/wheel-odometry/ouster_os1-64/calib_square_ccw_no_rot/ground_truth.tum",
+      "local_path": "calibration/intrinsic/wheel-odometry/gt_ouster_calib_square_ccw_no_rot_2025-02-07-14-17-21.tum",
+      "size_bytes": 3416434,
+      "sha256": "760cbd13fae0f65854e6e2e94976b9fb42fa22f776ea0a4896942f6177bcf4cd"
+    },
+    {
+      "remote_path": "ground-truth/calibration/intrinsic/wheel-odometry/ouster_os1-64/calib_square_ccw_rot/ground_truth.tum",
+      "local_path": "calibration/intrinsic/wheel-odometry/gt_ouster_calib_square_ccw_rot_2025-02-07-14-14-34.tum",
+      "size_bytes": 5012445,
+      "sha256": "850d801800a99210c1b4a63d8b4c1c45e647318bd524162f70adcc33cb62ed6a"
+    },
+    {
+      "remote_path": "ground-truth/calibration/intrinsic/wheel-odometry/ouster_os1-64/calib_square_cw_no_rot/ground_truth.tum",
+      "local_path": "calibration/intrinsic/wheel-odometry/gt_ouster_calib_square_cw_no_rot_2025-02-07-14-11-45.tum",
+      "size_bytes": 3478631,
+      "sha256": "9e06995c28a2114280c5f2ab7b3e90ab2e75c1f4e2cb95e66fe0fc38906e06e3"
+    },
+    {
+      "remote_path": "ground-truth/calibration/intrinsic/wheel-odometry/ouster_os1-64/calib_square_cw_rot/ground_truth.tum",
+      "local_path": "calibration/intrinsic/wheel-odometry/gt_ouster_calib_square_cw_rot_2025-02-07-14-08-54.tum",
+      "size_bytes": 4999053,
+      "sha256": "ac213207a539661fdf71906732a35db42226ff6fb4da4f17f603ec7bb13772da"
+    },
+    {
+      "remote_path": "ground-truth/calibration/intrinsic/wheel-odometry/robosense_rs-helios-5515/calib_square_ccw_no_rot/ground_truth.tum",
+      "local_path": "calibration/intrinsic/wheel-odometry/gt_robosense_calib_square_ccw_no_rot_2025-02-07-08-50-37.tum",
+      "size_bytes": 3492542,
+      "sha256": "f89ff9f120a38cfc5a6fbb5f21ef00f4886ae95c0b86d3972dc9a70e827b6495"
+    },
+    {
+      "remote_path": "ground-truth/calibration/intrinsic/wheel-odometry/robosense_rs-helios-5515/calib_square_ccw_rot/ground_truth.tum",
+      "local_path": "calibration/intrinsic/wheel-odometry/gt_robosense_calib_square_ccw_rot_2025-02-07-08-52-28.tum",
+      "size_bytes": 5629776,
+      "sha256": "a34c7c60ebc6872971dccb81e99316062ba9ec81c84f3495c35696880572eb3c"
+    },
+    {
+      "remote_path": "ground-truth/calibration/intrinsic/wheel-odometry/robosense_rs-helios-5515/calib_square_cw_no_rot/ground_truth.tum",
+      "local_path": "calibration/intrinsic/wheel-odometry/gt_robosense_calib_square_cw_no_rot_2025-02-07-08-48-20.tum",
+      "size_bytes": 3395064,
+      "sha256": "db6f5634aebbb0d9d959a73b4fcd97cc4f849bff6ee6eea09d889b09e3f0b3f1"
+    },
+    {
+      "remote_path": "ground-truth/calibration/intrinsic/wheel-odometry/robosense_rs-helios-5515/calib_square_cw_rot/ground_truth.tum",
+      "local_path": "calibration/intrinsic/wheel-odometry/gt_robosense_calib_square_cw_rot_2025-02-07-08-45-32.tum",
+      "size_bytes": 4956446,
+      "sha256": "bf41c50118db392fd79d3341758c9b9d53c5e0e8a2a08753801423c9b7ecbd99"
+    },
+    {
+      "remote_path": "ground-truth/calibration/intrinsic/wheel-odometry/velodyne_vlp-16/calib_square_ccw_no_rot/ground_truth.tum",
+      "local_path": "calibration/intrinsic/wheel-odometry/gt_velodyne_calib_square_ccw_no_rot_2025-02-05-10-25-14.tum",
+      "size_bytes": 3425906,
+      "sha256": "cc524da286dffdddd8945d8b67f6adc60eacd3314aed23199f7395bbb30cc3a3"
+    },
+    {
+      "remote_path": "ground-truth/calibration/intrinsic/wheel-odometry/velodyne_vlp-16/calib_square_ccw_rot/ground_truth.tum",
+      "local_path": "calibration/intrinsic/wheel-odometry/gt_velodyne_calib_square_ccw_rot_2025-02-05-10-28-23.tum",
+      "size_bytes": 5121280,
+      "sha256": "abdc18d3a00d8f6453e0a7fe5aeb1dda2ea0d6e6cd7b3aecc75215c6732e7786"
+    },
+    {
+      "remote_path": "ground-truth/calibration/intrinsic/wheel-odometry/velodyne_vlp-16/calib_square_cw_no_rot/ground_truth.tum",
+      "local_path": "calibration/intrinsic/wheel-odometry/gt_velodyne_calib_square_cw_no_rot_2025-02-05-10-23-00.tum",
+      "size_bytes": 3451080,
+      "sha256": "4c9b363c695a84e9522a53554b9fc7ea14c73d03563062d6143261a631c01d1b"
+    },
+    {
+      "remote_path": "ground-truth/calibration/intrinsic/wheel-odometry/velodyne_vlp-16/calib_square_cw_rot/ground_truth.tum",
+      "local_path": "calibration/intrinsic/wheel-odometry/gt_velodyne_calib_square_cw_rot_2025-02-05-10-20-37.tum",
+      "size_bytes": 5102935,
+      "sha256": "42058d6f9610fcf99de86c147b938bca6a9adfdcd22930db6d9a95259c96a58e"
+    }
+  ]
+}

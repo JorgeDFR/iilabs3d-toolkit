@@ -81,16 +81,20 @@ Once you've chosen your sequence and sensor, you can download it with the follow
 iilabs3d download <output_directory> <sequence_name> <sensor_name>
 ```
 
+The toolkit checks free space for your selection, verifies files by SHA-256, and resumes compatible partial downloads. See `iilabs3d download --help` for source and worker options. Use `iilabs3d verify` to check downloaded files offline.
+
+Downloads prefer INESC TEC and fall back to the Hugging Face mirror when needed. Use `--source huggingface` to choose the mirror directly. [Hugging Face mirror](https://huggingface.co/datasets/JorgeDFR/IILABS3D)
+
 For instance, you could download all benchmark sequences for all sensors as follows:
 
 ```shell
 iilabs3d download ~/data bench all
 ```
->**Note**: The sequence will be saved at `<save_directory>/iilabs3d-dataset/<sequence_prefix>/<sequence_name>`. For example:
+>**Note**: The sequence will be saved at `<save_directory>/iilabs3d_dataset/<sequence_prefix>/<sequence_name>`. For example:
 
 ```shell
 data
-  - iilabs3d-dataset
+  - iilabs3d_dataset
     - benchmark
       - livox_mid-360
         - calib_livox_mid-360.yaml
@@ -165,6 +169,8 @@ iilabs3d correct-frame <trajectory.tum> <ref_frame> [--sensor <sensor_name>]
 
 Distributed under the _BSD 3-Clause License_.
 See [LICENSE](/LICENSE) for more information.
+
+The IILABS 3D dataset by Ribeiro et al. and INESC TEC is licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
 ## References
 

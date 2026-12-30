@@ -37,3 +37,4 @@ cmake-build-debug
 .idea
 python/dist
 .vscode
+/temp/

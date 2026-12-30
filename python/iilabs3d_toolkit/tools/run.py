@@ -1,4 +1,5 @@
 import typer
+from enum import Enum
 from pathlib import Path
 from typing import Sequence
 from typing_extensions import Annotated, Optional
@@ -6,8 +7,14 @@ from rich.console import Group
 from rich.panel import Panel
 
 from iilabs3d_toolkit.tools.console import console
-from iilabs3d_toolkit.download.dataset_info import *
-from iilabs3d_toolkit.download.download_data import download_files
+from iilabs3d_toolkit.download.dataset_info import (
+    iilabs3d_bench_seq, iilabs3d_calib_seq_extrinsic, iilabs3d_calib_seq_imu_intrinsic,
+    iilabs3d_calib_seq_wheel_odom, iilabs3d_lidar_sensors,
+)
+from iilabs3d_toolkit.download.download_data import download_files, verify_files
+from iilabs3d_toolkit.download.planner import (
+    ALIASES, BENCH, EXTRINSIC, SEQUENCES, SENSORS, DatasetError, expand_sensor, expand_sequence,
+)
 from iilabs3d_toolkit.tools.convert_bag_ros2 import convert_bags
 from iilabs3d_toolkit.tools.eval import compute_metrics
 from iilabs3d_toolkit.tools.frame_correction import correct_ref_frame, iilabs3d_ref_frames
@@ -18,7 +25,7 @@ app = typer.Typer()
              help="List all available IILABS 3D Dataset sequences and categories.")
 def list_sequences() -> None:
     panel_group = Group(
-        Panel("\n".join(["all", "bench", "calib", "calib_imu", "calib_wheel_odom", "calib_extrinsic"]), title="Meta"),
+        Panel("\n".join(ALIASES), title="Meta"),
         Panel("\n".join(iilabs3d_bench_seq), title="Benchmark Sequences"),
         Panel("\n".join(iilabs3d_calib_seq_imu_intrinsic), title="IMU Calibration Sequences"),
         Panel("\n".join(iilabs3d_calib_seq_wheel_odom), title="Wheel Odometry Calibration Sequences"),
@@ -27,14 +34,8 @@ def list_sequences() -> None:
     console.print(panel_group)
 
 def complete_sequence(incomplete: str) -> Sequence[str]:
-    sequences = (
-        ["all", "bench", "calib", "calib_imu", "calib_wheel_odom", "calib_extrinsic"] 
-        + iilabs3d_bench_seq 
-        + iilabs3d_calib_seq_imu_intrinsic 
-        + iilabs3d_calib_seq_wheel_odom 
-        + iilabs3d_calib_seq_extrinsic
-    )
-    return [seq for seq in sequences if seq.startswith(incomplete)]
+    return [seq for seq in (*ALIASES, *SEQUENCES) if seq.startswith(incomplete)]
+
 
 @app.command("list-sensors", 
              help="List all available 3D LiDAR sensors in the IILABS 3D Dataset.")
@@ -47,81 +48,77 @@ def list_sensors() -> None:
 def complete_sensor(incomplete: str) -> Sequence[str]:
     return [sensor for sensor in iilabs3d_lidar_sensors if sensor.startswith(incomplete)]
 
-@app.command("download",
-             help="Download sequences and sensor data. Use 'list-sequences' and 'list-sensors' to view available options.")
+def complete_dataset_sensor(incomplete: str) -> Sequence[str]:
+    return [sensor for sensor in SENSORS if sensor.startswith(incomplete)]
+
+
+class DownloadSource(str, Enum):
+    auto = "auto"
+    inesctec = "inesctec"
+    huggingface = "huggingface"
+
+
+DatasetDirectory = Annotated[Path, typer.Argument(
+    help="Parent directory of iilabs3d_dataset.", show_default=False,
+)]
+SequenceSelector = Annotated[str, typer.Argument(
+    help="Sequence or category (see list-sequences).", autocompletion=complete_sequence,
+)]
+SensorSelector = Annotated[Optional[str], typer.Argument(
+    help="LiDAR sensor or all (see list-sensors).", autocompletion=complete_dataset_sensor,
+    show_default=False,
+)]
+
+
+def dataset_selection(sequence, sensor, action):
+    try:
+        sequences = expand_sequence(sequence)
+        if sensor is None and set(sequences).intersection((*BENCH, *EXTRINSIC)):
+            if not typer.confirm(f"No sensor specified. {action} data for all sensors?"):
+                raise typer.Abort()
+        return expand_sensor(sensor), sequences
+    except DatasetError as exc:
+        raise typer.BadParameter(str(exc)) from None
+
+
+@app.command("download", help="Check disk space, then download and verify selected files. Use --dry-run to inspect the plan.")
 def download(
-    dataset_dir: Annotated[Path, typer.Argument(
-        help="Output directory to save the dataset. Sequences will be stored in sub-folders. Use the same directory for multiple downloads.", 
-        show_default=False
-    )],
-    sequence: Annotated[str, typer.Argument(
-        help="Sequence to download from the dataset (see 'list-sequences' for available options)", 
-        show_default=False, 
-        autocompletion=complete_sequence
-    )],
-    sensor: Annotated[Optional[str], typer.Argument(
-        help="3D LiDAR sensor model to download (see 'list-sensors' for available options)", 
-        show_default=False, 
-        autocompletion=complete_sensor
-    )] = None
+    dataset_dir: DatasetDirectory,
+    sequence: SequenceSelector,
+    sensor: SensorSelector = None,
+    source: Annotated[DownloadSource, typer.Option(help="Dataset source. Hugging Face requires a verified data revision.")] = DownloadSource.auto,
+    workers: Annotated[int, typer.Option(min=1, max=8, help="Number of simultaneous file transfers.")] = 2,
+    resume: Annotated[bool, typer.Option("--resume/--no-resume", help="Resume compatible staged transfers.")] = True,
+    dry_run: Annotated[bool, typer.Option(help="Display the plan without writing files or using the network.")] = False,
 ) -> None:
-    # Handle sequences
-    if sequence == "all":
-        console.print("Downloading all sequences")
-        sequences = iilabs3d_bench_seq + iilabs3d_calib_seq_imu_intrinsic + iilabs3d_calib_seq_wheel_odom + iilabs3d_calib_seq_extrinsic
-    elif sequence == "bench":
-        console.print("Downloading all benchmark sequences")
-        sequences = iilabs3d_bench_seq
-    elif sequence == "calib":
-        console.print("Downloading all calibration sequences")
-        sequences = iilabs3d_calib_seq_imu_intrinsic + iilabs3d_calib_seq_wheel_odom + iilabs3d_calib_seq_extrinsic
-    elif sequence == "calib_imu":
-        console.print("Downloading all IMU intrinsic calibration sequences")
-        sequences = iilabs3d_calib_seq_imu_intrinsic
-    elif sequence == "calib_wheel_odom":
-        console.print("Downloading all wheel odometry calibration sequences")
-        sequences = iilabs3d_calib_seq_wheel_odom
-    elif sequence == "calib_extrinsic":
-        console.print("Downloading all extrinsic calibration sequences")
-        sequences = iilabs3d_calib_seq_extrinsic
-    elif sequence in (iilabs3d_bench_seq + iilabs3d_calib_seq_imu_intrinsic + iilabs3d_calib_seq_wheel_odom + iilabs3d_calib_seq_extrinsic):
-        sequences = [sequence]
-    else:
-        console.log(f"[red]Error: '{sequence}' is not a valid sequence.")
-        raise typer.Abort()
+    sensors, sequences = dataset_selection(sequence, sensor, "Download")
+    try:
+        status = download_files(sensors, sequences, dataset_dir, source=source.value, workers=workers,
+                                dry_run=dry_run, resume=resume)
+    except (DatasetError, OSError) as exc:
+        console.print(f"Download failed: {exc}", markup=False, highlight=False)
+        status = 1
+    except KeyboardInterrupt:
+        console.print("Download interrupted.")
+        status = 130
+    if status:
+        raise typer.Exit(status)
 
-    # Determine if any sequence requires a sensor
-    requires_sensor = any(seq in (iilabs3d_bench_seq + iilabs3d_calib_seq_extrinsic) for seq in sequences)
-    
-    # Handle sensors
-    sensors = []
-    if requires_sensor and sensor == None:
-        # Prompt user to confirm downloading all sensors
-        confirm = typer.confirm("No sensor specified. Download data for all sensors?")
-        if not confirm:
-            console.log("[red]Aborting download.")
-            raise typer.Abort()
-        sensor = "all"
-    elif sensor == None:
-        sensor = "all"
 
-    if sensor == "all":
-        sensors = iilabs3d_lidar_sensors
-    elif sensor in iilabs3d_lidar_sensors:
-        sensors = [sensor]
-    else:
-        console.log(f"[red]Error: '{sensor}' is not a valid sensor.")
-        raise typer.Abort()
+@app.command("verify", help="Verify selected local dataset files offline using the bundled SHA-256 manifest.")
+def verify(dataset_dir: DatasetDirectory, sequence: SequenceSelector, sensor: SensorSelector = None) -> None:
+    sensors, sequences = dataset_selection(sequence, sensor, "Verify")
+    try:
+        status = verify_files(sensors, sequences, dataset_dir)
+    except (DatasetError, OSError) as exc:
+        console.print(f"Verification failed: {exc}", markup=False, highlight=False)
+        status = 1
+    except KeyboardInterrupt:
+        console.print("Verification interrupted.")
+        status = 130
+    if status:
+        raise typer.Exit(status)
 
-    # Create output directory if needed
-    dataset_dir.mkdir(parents=True, exist_ok=True)
-    
-    # Download files
-    if requires_sensor:
-        console.print(f"Downloading [bold]{len(sequences)}[/] sequence(s) for [bold]{len(sensors)}[/] sensor(s) to '{dataset_dir}'")
-    else:
-        console.print(f"Downloading [bold]{len(sequences)}[/] sequence(s) to '{dataset_dir}'")
-    download_files(sensors, sequences, dataset_dir)
 
 @app.command("convert",
              help="Convert ROS 1 bag file(s) from to ROS 2 format")
